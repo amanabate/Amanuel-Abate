@@ -51,16 +51,16 @@
 
 ### 📊 GitHub Stats:
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=emmanuelabate&show_icons=true&theme=radical" alt="GitHub Stats" /><br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=emmanuelabate&theme=radical" alt="GitHub Streak" /><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=emmanuelabate&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AmanuelAbate&show_icons=true&theme=radical" alt="GitHub Stats" /><br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmanuelAbate&theme=radical" alt="GitHub Streak" /><br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmanuelAbate&layout=compact&theme=radical" alt="Top Languages" />
 </p>
 
 ---
 
 ### 🐍 Contribution Snake:
-![GitHub Snake Light](https://github.com/emmanuelabate/emmanuelabate/blob/output/github-contribution-grid-snake.svg#gh-light-mode-only)
-![GitHub Snake Dark](https://github.com/emmanuelabate/emmanuelabate/blob/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
+![GitHub Snake Light](https://github.com/AmanuelAbate/AmanuelAbate/blob/output/github-contribution-grid-snake.svg#gh-light-mode-only)
+![GitHub Snake Dark](https://github.com/AmanuelAbate/AmanuelAbate/blob/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
 
 ---
 
